@@ -2,7 +2,6 @@
 @font-face{font-family:'Newsreader';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/newsreader.woff2) format('woff2')}
 @font-face{font-family:'Newsreader';font-style:italic;font-weight:500;font-display:swap;src:url(fonts/newsreader-italic.woff2) format('woff2')}
 @font-face{font-family:'Figtree';font-style:normal;font-weight:400 800;font-display:swap;src:url(fonts/figtree.woff2) format('woff2')}
-@font-face{font-family:'Bricolage Grotesque';font-style:normal;font-weight:800;font-display:swap;src:url(fonts/bricolage-grotesque.woff2) format('woff2')}
 
 /* Layout: one calm column of text beside a stacked "Thursday" day card; below it three plain promises, a founding families band and a quiet footer. */
 :root{
@@ -10,7 +9,7 @@
   --teal:#3d5e5a; --teal-2:#7fb0a6; --mustard:#d9a326; --mustard-ink:#6b4f0c; --flag:#9a4b2c;
   --on-teal:#f2f7f6;
   --band:#3d5e5a; --on-band:#f2f7f6; --band-accent:#f4cf6a;
-  --display:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --display:"Figtree","Segoe UI",system-ui,sans-serif;
   --body:"Figtree","Segoe UI",system-ui,sans-serif;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
